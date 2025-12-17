@@ -1,0 +1,5 @@
+pandas
+langchain
+langchain-openai
+langchain-pinecone
+pinecone-client
